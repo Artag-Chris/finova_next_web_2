@@ -25,7 +25,7 @@ const trackEvent = (eventName, eventData = {}) => {
     window.dataLayer.push({
       event: eventName,
       timestamp: new Date().toISOString(),
-      ...eventData,
+      ...eventData, 
     });
   }
 };
