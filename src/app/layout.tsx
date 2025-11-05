@@ -5,6 +5,7 @@ import { Urbanist, Nunito, Inter } from "next/font/google";
 import "slick-carousel/slick/slick.css";
 import "./assets/main.css";
 import { GoogleTagManager } from './Components/GoogleTagManager';
+import { FacebookVerification } from './Components/Analytics/FacebookVerification';
 import Script from 'next/script';
 import { ReactNode } from 'react';
 import FloatingButtons from './Components/Common/FloatingButtons';
@@ -150,6 +151,9 @@ export default function RootLayout({
    
         {/* Google Tag Manager */}
         <GoogleTagManager />
+
+        {/* Facebook Domain Verification */}
+        <FacebookVerification />
       </head>
       <body className={`${urbanist.variable} ${nunito.variable} ${inter.className}`}>
       
